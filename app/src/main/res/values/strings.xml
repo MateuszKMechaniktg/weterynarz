@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">weterynarz</string>
+    <string-array name="gatunki_string">
+        <item>Kot</item>
+        <item>Pies</item>
+        <item>Świnka morska</item>
+    </string-array>
+</resources>
